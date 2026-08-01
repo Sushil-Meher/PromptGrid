@@ -47,3 +47,6 @@ supabase/.temp/
 
 # local Claude Code settings (machine-specific, not shared project config)
 .claude/settings.local.json
+
+.vercel
+.env*
